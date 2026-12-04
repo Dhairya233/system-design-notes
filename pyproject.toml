@@ -1,0 +1,32 @@
+[project]
+name = "sdlab"
+version = "1.0.0"
+description = "Two written system designs (URL shortener, real-time chat) plus tested code for the building blocks: base62, consistent hashing, LRU cache, token bucket."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []          # standard library only
+
+[tool.setuptools]
+packages = ["sdlab"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.coverage.run]
+source = ["sdlab"]
+
+[tool.coverage.report]
+fail_under = 95
+show_missing = true
+exclude_lines = ["pragma: no cover", "if __name__ == .__main__.:"]
+
+[tool.ruff]
+line-length = 130
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "BLE", "SIM"]
+ignore = ["SIM905"]
+per-file-ignores = { "scripts/*" = ["E501"], "tests/*" = ["E501", "B905"] }

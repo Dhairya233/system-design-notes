@@ -148,7 +148,7 @@ sdlab/
   demo.py                 the measurements (python -m sdlab)
 tests/test_sdlab.py
 scripts/record_demo.py    regenerates docs/demo.svg
-.github/                  CI (Python 3.10, 3.12, 3.13), CodeQL, Dependabot
+.github/                  CI (Python 3.10, 3.12, 3.13), CodeQL
 ```
 
 ## Limitations
